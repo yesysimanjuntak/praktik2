@@ -1,0 +1,27 @@
+
+.product-card {
+  background-color: rgba(255,255,255,0.03);
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border-left: 4px solid #00aaff;
+  color: #fff;
+}
+
+.price {
+  color: #00e0ff;
+  font-weight: 700;
+}
+
+.out-of-stock {
+  color: gray;
+  font-style: italic;
+}
+
+.App {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  color: #fff;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
